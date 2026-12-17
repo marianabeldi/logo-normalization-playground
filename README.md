@@ -10,8 +10,8 @@ Open `index.html` in a modern browser. No installation, backend or third-party A
 
 - Detect transparent or solid backgrounds and the visible logo bounds using pixel analysis.
 - Trim unnecessary whitespace.
-- Fit proportionally within the configurable central area (80% by default) and center without stretching or cropping.
-- Optionally compensate for perceived visual weight.
+- Fit proportionally within the configurable central area (70% by default) and center without stretching or cropping.
+- Compensate for perceived visual weight by default (can be disabled).
 - Extend detected solid backgrounds to fill the output canvas.
 - Compare original and processed logos, adjust settings, and export individual images or a batch ZIP with JSON metadata.
 - Flag ambiguous images for review. SVGs are rasterized for export.
