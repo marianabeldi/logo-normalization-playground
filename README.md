@@ -1,6 +1,6 @@
 # Logo Normalization Playground
 
-A standalone browser-based prototype for normalizing merchant logos, built for Benepass.
+A standalone browser-based prototype for normalizing merchant logos.
 
 ## Usage
 
